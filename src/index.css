@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --color-pine: #0f3d3a;
+  --color-pine-soft: #e3efed;
+  --color-saffron: #e8a33d;
+  --color-mist: #f2f6f5;
+  --color-ink: #1c2b2a;
+}
+
+body { background: var(--color-mist); color: var(--color-ink); }
+h1, h2, h3 { font-family: var(--font-display); }
+
+.input { @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:border-pine focus:outline-none focus:ring-2 focus:ring-pine/20; }
+.btn { @apply inline-flex items-center justify-center rounded-lg bg-pine px-4 py-2 text-sm font-semibold text-white hover:bg-pine/90 disabled:opacity-50 cursor-pointer; }
+.btn-ghost { @apply inline-flex items-center justify-center rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-ink hover:bg-slate-50 cursor-pointer; }
+.btn-danger { @apply inline-flex items-center justify-center rounded-lg bg-red-600 px-4 py-2 text-sm font-semibold text-white hover:bg-red-700 cursor-pointer; }
+.card { @apply rounded-xl border border-slate-200 bg-white p-5; }
+.label { @apply mb-1 block text-sm font-medium; }
+.err { @apply mt-1 text-xs text-red-600; }
